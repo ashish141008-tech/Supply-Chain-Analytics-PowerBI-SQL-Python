@@ -117,15 +117,15 @@ Tasks performed:
 
 ### Executive Overview
 
-*[Add Screenshot](https://github.com/ashish141008-tech/Supply-Chain-Analytics-PowerBI-SQL-Python/blob/main/Supply%20Chain%20Executive%20Overview.png)*
+*[Screenshot](https://github.com/ashish141008-tech/Supply-Chain-Analytics-PowerBI-SQL-Python/blob/main/Supply%20Chain%20Executive%20Overview.png)*
 
 ### Sales & Profit Analysis
 
-*(https://github.com/ashish141008-tech/Supply-Chain-Analytics-PowerBI-SQL-Python/blob/main/Sales%20%26%20Profit%20Analysis.png)*
+*[Screenshot](https://github.com/ashish141008-tech/Supply-Chain-Analytics-PowerBI-SQL-Python/blob/main/Sales%20%26%20Profit%20Analysis.png)*
 
 ### Delivery & Operations Analysis
 
-*(Add Screenshot)*
+*[Screenshot](https://github.com/ashish141008-tech/Supply-Chain-Analytics-PowerBI-SQL-Python/blob/main/Delivery%20%26%20Operations%20Analysis.png)*
 
 ---
 
