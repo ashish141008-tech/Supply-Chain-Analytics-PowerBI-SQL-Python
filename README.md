@@ -171,3 +171,7 @@ Tasks performed:
 - Python
 - Excel
 - Microsoft Fabric
+
+📧 LinkedIn: *(www.linkedin.com/in/ashish-gupta-8245003ba)*
+
+💻 GitHub: *(Add your GitHub Profile URL)*
